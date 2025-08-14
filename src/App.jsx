@@ -15,6 +15,7 @@ function App() {
   return (
     <div>
       <p>temperature: {weather.temperature}</p>
+      <p>windspeed: {weather.windspeed}</p>
     </div>
   );
 }
